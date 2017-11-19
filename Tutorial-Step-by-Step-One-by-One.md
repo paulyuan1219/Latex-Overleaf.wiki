@@ -277,12 +277,61 @@ $$x^2=1 \mbox{ implies }x=\pm 1$$
 ```
 14. A list of common algebraic operators in LaTeX
 ```text
+\documentclass{article}
+
+\title{Operators}
+\author{VK}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{itemize}
+    \item $a+b$
+    \item $a-b$
+    \item $-a$
+    \item $a\cdot b$
+    \item $a\times b$
+    \item $a/b$
+    \item ${a\over b}$
+    \item $\frac{a}{b}$
+\end{itemize}
+
+\end{document}
+              
 ```
 15. Writing integrals in LaTeX
 ```text
+    $$\int_{0}^{\pi}x^2\,dx$$
+
 ```
 16. How to create matrices in LaTeX
+In this video, Vince shows how to quickly write out matrices in LaTeX, using the amsmath package and the \pmatrix (for a matrix with curly brackets), \matrix (for a matrix with no brackets), and \vmatrix (used to denote the determinant of a matrix) commands. 
+
 ```text
+\documentclass{article}
+
+
+\usepackage{amsmath}
+
+\title{Matrices}
+\author{VK}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+$$
+\begin{vmatrix}
+a&b\\
+c&d\\
+e&f\\
+\end{vmatrix}
+$$
+
+\end{document}
 ```
 17. How to write multi lined equations using the align environment
 ```text
