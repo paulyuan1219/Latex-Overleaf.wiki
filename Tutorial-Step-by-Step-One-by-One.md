@@ -19,6 +19,21 @@ But let's throw in a <b>tag</b>.
 
 
 2. Including titles in your LaTeX document
+```text
+\documentclass{article}
+
+\title{Hello world}
+\author{VK}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+Hello, World!
+\end{document}
+```
+
 3. Including an abstract in your article
 4. How to create lists (bullet points and enumerations) in LaTeX
 5. How to include tables in a LaTeX document
