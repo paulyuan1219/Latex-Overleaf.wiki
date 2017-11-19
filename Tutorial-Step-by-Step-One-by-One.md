@@ -205,15 +205,75 @@ A book on game theory is \cite{frakes1992information}.
 ```
 10. Including inline mathematics in LaTeX documents
 ```text
+\documentclass{article}
+
+\title{Inline mathematics}
+\author{VK}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+Mathematics is really easy to include: $x^2$. Or you can also type \((a+b)^2=a^2+2ab+b^2\).
+\end{document}
 ```
 11. Including displayed mathematics (equations and formulae)
 ```text
+\documentclass{article}
+
+\title{Displayed mathematics}
+\author{VK}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+Here is an important formula:
+
+\[\sum_{i=1}^{n}i=\frac{n(n+1)}{2}\]
+\end{document}
 ```
 12. How to include and reference equations
 ```text
+\documentclass{article}
+
+\title{Equations}
+\author{VK}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{equation}\label{my_first_eqn}
+    e=mc^2
+\end{equation}
+
+In (\ref{my_first_eqn}) we have a very well known result.
+
+\end{document}
+              
 ```
 13. Including text within equations in LaTeX
 ```text
+\documentclass{article}
+
+\usepackage{amsmath}
+
+\title{Text in mathematics}
+\author{VK}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+$$x^2=1 \text{ implies }x=\pm 1$$ % Use amsmath here
+$$x^2=1 \mbox{ implies }x=\pm 1$$
+
+\end{document}
 ```
 14. A list of common algebraic operators in LaTeX
 ```text
