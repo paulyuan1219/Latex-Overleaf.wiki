@@ -334,7 +334,29 @@ $$
 \end{document}
 ```
 17. How to write multi lined equations using the align environment
+In large equations or derivations which span multiple lines, we can use the \begin{align} and \end{align} commands to correctly display the aligned mathematics. Here we use the ampersand (&) command to ensure the equations always line up as desired. We also see how to use the \nonumber command to remove the equation number from intermediate steps in the equation if required.
+
 ```text
+\documentclass{article}
+
+
+\usepackage{amsmath}
+
+\title{Aligned mathematics}
+\author{VK}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{align}
+    (x+h)^2-x^2 & = x^2+2xh+h^2-x^2 &&\text{(by distributivity)}\nonumber\\
+                & = 2xh+h^2 &&\text{(by subtraction)}\\
+                & = h(2x+h)
+\end{align}
+
+\end{document}
 ```
 18. How to handle mathematical expressions involving case statements
 ```text
