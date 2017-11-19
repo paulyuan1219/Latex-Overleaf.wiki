@@ -59,9 +59,56 @@ Hello, World!
 
 4. How to create lists (bullet points and enumerations) in LaTeX
 ```text
+
+\documentclass{article}
+
+\title{Lists}
+\author{VK}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{itemize}
+    \item This is a bullet point.
+    \item This is another one.
+\end{itemize}
+
+Here is some stuff I really need enumerated:
+
+\begin{enumerate}
+    \item This is the 1st item.
+    \item This is the second item.
+\end{enumerate}
+
+\end{document}
+
 ```
 5. How to include tables in a LaTeX document
 ```text
+\documentclass{article}
+
+\title{Tables}
+\author{VK}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{tabular}{|l|c|r|}
+    \hline
+    Name & Gender & Start Time\\
+    \hline
+    Angelico & Male & 1100\\
+    \hline
+    Leanne & Female & 0730\\
+    \hline
+\end{tabular}
+
+
+\end{document}
 ```
 6. How to include and display images and graphics
 ```text
