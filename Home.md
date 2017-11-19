@@ -1,29 +1,29 @@
-Welcome to the Latex-Overleaf wiki!
+## Welcome to the Latex-Overleaf wiki!
 
-### Video Tutorials
-How to create a very basic hello world document using LaTeX
-Including titles in your LaTeX document
-Including an abstract in your article
-How to create lists (bullet points and enumerations) in LaTeX
-How to include tables in a LaTeX document
-How to include and display images and graphics
-How to draw diagrams using the TikZ package
-How to organise and reference sections in LaTeX documents
-How to include a bibliography using bibtex
-Including inline mathematics in LaTeX documents
-Including displayed mathematics (equations and formulae)
-How to include and reference equations
-Including text within equations in LaTeX
-A list of common algebraic operators in LaTeX
-Writing integrals in LaTeX
-How to create matrices in LaTeX
-How to write multi lined equations using the align environment
-How to handle mathematical expressions involving case statements
-How to create a basic slideshow presentation in LaTeX with Beamer
-Presentations Part 2: Creating a title page, sections and slide titles
-Getting started with LaTeX and Overleaf (formerly writeLaTeX)
-How to get started writing your thesis in LaTeX
-How to download project files
-How to upload files to a new project
-How to link your ORCID iD to your Overleaf account
-What is the full history service?
+### [Video Tutorials](https://www.overleaf.com/help/category/video_tutorials)
+1. How to create a very basic hello world document using LaTeX
+2. Including titles in your LaTeX document
+3. Including an abstract in your article
+4. How to create lists (bullet points and enumerations) in LaTeX
+5. How to include tables in a LaTeX document
+6. How to include and display images and graphics
+7. How to draw diagrams using the TikZ package
+8. How to organise and reference sections in LaTeX documents
+9. How to include a bibliography using bibtex
+10. Including inline mathematics in LaTeX documents
+11. Including displayed mathematics (equations and formulae)
+12. How to include and reference equations
+13. Including text within equations in LaTeX
+14. A list of common algebraic operators in LaTeX
+15. Writing integrals in LaTeX
+16. How to create matrices in LaTeX
+17. How to write multi lined equations using the align environment
+18. How to handle mathematical expressions involving case statements
+19. How to create a basic slideshow presentation in LaTeX with Beamer
+20. Presentations Part 2: Creating a title page, sections and slide titles
+21. Getting started with LaTeX and Overleaf (formerly writeLaTeX)
+22. How to get started writing your thesis in LaTeX
+23. How to download project files
+24. How to upload files to a new project
+25. How to link your ORCID iD to your Overleaf account
+26. What is the full history service?
