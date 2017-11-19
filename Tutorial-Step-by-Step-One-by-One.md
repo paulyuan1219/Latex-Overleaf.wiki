@@ -112,15 +112,96 @@ Here is some stuff I really need enumerated:
 ```
 6. How to include and display images and graphics
 ```text
+\documentclass{article}
+
+\usepackage{graphicx}
+
+\title{Pictures}
+\author{VK}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{center}
+\includegraphics[width=8cm]{Duck.png}
+\end{center}
+
+
+\end{document}
 ```
 7. How to draw diagrams using the TikZ package
 ```text
+\documentclass{article}
+
+\usepackage{tikz}
+
+\title{Drawing}
+\author{VK}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{tikzpicture}
+    \draw (0,0) -- (0,2);
+    \draw (-1, 1) -- (1,1);
+    \draw (0,0) -- (1,-1);
+    \draw (0,0) -- (-1,-1);
+    \draw (0,2.5) circle(.5);
+\end{tikzpicture}
+
+\end{document}
+              
+            
 ```
 8. How to organise and reference sections in LaTeX documents
 ```text
+\documentclass{article}
+
+\title{Sections and referencing}
+\author{VK}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+    
+\section{A bigger section}
+
+In Section \ref{introsection}
+    
+\section{My first section}\label{introsection}
+This is my first section.
+
+    \subsection{Another important thing}
+    Hi
+    \subsection{and another}
+    Bye
+    
+\end{document}
 ```
 9. How to include a bibliography using bibtex
 ```text
+\documentclass{article}
+
+\title{Bibliographies}
+\author{VK}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+A book on game theory is \cite{frakes1992information}.
+
+\newpage
+\bibliographystyle{plain}
+\bibliography{bibliography.bib}
+
+\end{document}
 ```
 10. Including inline mathematics in LaTeX documents
 ```text
